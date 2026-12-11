@@ -1,6 +1,6 @@
 # Lamdera 1.5.0 `Type.Solve.isGeneric` crash
 
-> **Fixed:** As of 11/20/2026, this bug is fixed in Lamdera 1.5.1 and 1.6.0.
+> **Fixed:** As of 11/20/2026, this bug is fixed in Lamdera 1.5.1 and 1.6.0 by [lamdera/compiler@0131617](https://github.com/lamdera/compiler/commit/0131617b5a3d284c8a17204bc71366a009f9e809).
 
 Lamdera 1.5.0 crashes while type-checking `src/Main.elm`. Lamdera 1.4.0 compiles it.
 
